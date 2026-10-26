@@ -1,0 +1,11 @@
+tensorflow==2.21.0
+tf_keras==2.21.0
+streamlit==1.56.0
+numpy==2.2.6
+Pillow==12.2.0
+
+# Only needed for the training and evaluation notebooks
+matplotlib==3.10.8
+pandas==2.3.3
+seaborn==0.13.2
+scikit-learn
